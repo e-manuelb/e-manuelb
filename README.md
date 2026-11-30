@@ -1,40 +1,39 @@
-Hello, my name is Emanuel and I am a Backend Developer with extensive experience working with Java (Spring Boot) and PHP (Laravel). However, I also possess the skills to work as a Fullstack Developer, having worked with a range of technologies across both the frontend and backend.
+### Hi, I'm Emanuel 👋
 
-My backend expertise includes PHP (Laravel), Java (Spring Boot), and NodeJS, while on the frontend, I have worked with React and VueJS. As a Systems Analysis and Development student, I have gained a deep understanding of software design and development principles, which I apply to my work every day.
+Backend software engineer with 5 years of experience, the last 3 in **Java and Spring Boot**. I build and run high-traffic microservices and high-volume integrations, and my strength is diagnosing and fixing systems under real production load, with measured results.
 
-As a technology enthusiast, I am always eager to learn new technologies and stay up-to-date with industry trends and advancements. I am passionate about creating efficient and reliable software solutions that meet and exceed client expectations.
+Based in **Portugal**, authorized to work in the EU (no visa sponsorship needed).
 
-<p align="center">
- <img src="https://github-readme-stats.vercel.app/api?username=e-manuelb&theme=react&show_icons=true&count_private=true&hide_border=true" height="190"> 
- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=e-manuelb&layout=compact&theme=react&hide_border=true&langs_count=8">
+**Some recent results**
+
+- Removed unnecessary JPA cascade mappings that loaded one record 2.2M times per cycle: worst-case response time went from **13.9 s to 86 ms** and CPU from **96% to 3%**.
+- Built the resilience layer (retry with backoff and jitter, circuit breaker, bulkhead, rate limiter) for a partner integration handling **~1M requests/day**, validated with K6 load tests, and packaged it as a shared library.
+- Redesigned a bulk import pipeline (multi-row JDBC batches, per-row savepoints, dead-letter queues): **~10x throughput** in production, a 1.6M-row file went from 48 to ~5 minutes.
+- Maintain 20 integration connectors (REST, SOAP, FTP and S3 importers) for banks, fintechs and retailers.
+
+**Stack**
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white">
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white">
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white">
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white">
 </p>
 
-<p align="center">
-    <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white">
-    <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white">
-    <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white">
-    <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white">
-    <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
-    <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white">
-    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-    <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D">
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-    <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white">
-    <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white">
-    <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white">
-    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-</p>
+Also: Resilience4j, OpenFeign, Hibernate/JPA, Liquibase/Flyway, JUnit, Mockito, K6, SonarQube, GitHub Actions / GitLab CI. Secondary: PHP (Laravel), React, TypeScript.
 
-##
+Currently studying for a BSc in Computer Engineering at Universidade Aberta.
 
-<p align="center">
-    <a href="https://www.instagram.com/emanuelcavalcanteb/" target="_blank"><img
-            src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"
-            target="_blank"></a>
-    <a href="mailto:emanuelcavalcanteb@gmail.com"><img
-            src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white"
-            target="_blank"></a>
-    <a href="https://www.linkedin.com/in/emanuelcavalcanteb/" target="_blank"><img
-            src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"
-            target="_blank"></a>
+**Contact**
+
+<p>
+  <a href="https://www.linkedin.com/in/emanuelcavalcanteb/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:emanuelvcbarros@gmail.com"><img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
