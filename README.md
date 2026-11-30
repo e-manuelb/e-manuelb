@@ -2,8 +2,6 @@
 
 Backend software engineer with 5 years of experience, the last 3 in **Java and Spring Boot**. I build and run high-traffic microservices and high-volume integrations, and my strength is diagnosing and fixing systems under real production load, with measured results.
 
-Based in **Portugal**, authorized to work in the EU (no visa sponsorship needed).
-
 **Some recent results**
 
 - Removed unnecessary JPA cascade mappings that loaded one record 2.2M times per cycle: worst-case response time went from **13.9 s to 86 ms** and CPU from **96% to 3%**.
