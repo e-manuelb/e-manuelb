@@ -27,7 +27,7 @@ Backend software engineer with 5 years of experience, the last 3 in **Java and S
   <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white">
 </p>
 
-Also: Resilience4j, OpenFeign, Spring Data JPA / Hibernate, JDBC, Spring Batch, Spring Security / JWT, SOAP, PostgreSQL, Liquibase / Flyway, OpenTelemetry, Loki, Helm, GitHub Actions, GitLab CI, JUnit, Mockito, WireMock, Testcontainers, K6, SonarQube, JaCoCo. Frontend: React, TypeScript.
+Also: Resilience4j, OpenFeign, Retrofit, Spring Data JPA / Hibernate, JDBC, Spring Batch, Spring Security / JWT, SOAP, PostgreSQL, Liquibase / Flyway, OpenTelemetry, Loki, Helm, GitHub Actions, GitLab CI, JUnit, Mockito, WireMock, Testcontainers, K6, SonarQube, JaCoCo. Frontend: React, TypeScript, Tailwind CSS, MUI.
 
 Currently studying for a BSc in Computer Engineering at Universidade Aberta.
 
